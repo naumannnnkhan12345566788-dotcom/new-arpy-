@@ -1,0 +1,97 @@
+<header class="homepage2-body">
+    <div id="vl-header-sticky" class="vl-header-area vl-transparent-header">
+      <div class="container">
+        <div class="row align-items-center row-bg1">
+          <div class="col-lg-2 col-md-6 col-6">
+            <div class="vl-logo">
+              <a href="./"><img src="assets/img/1/arpy.jpg" alt="Professional Solar Panel Cleaning Services in Delhi" title="Professional Solar Panel Cleaning Services in Delhi"></a>
+            </div>
+          </div>
+          <div class="col-lg-8 d-none d-lg-block">
+            <div class="vl-main-menu text-center">
+              <nav class="vl-mobile-menu-active">
+                <ul>
+  <li><a href="./" class="nav-link">Home</a></li>
+  <li><a href="about" class="nav-link">About Us</a></li>
+
+  <!-- Solutions Dropdown -->
+  <li class="has-dropdown">
+    <a href="#">
+      Solutions 
+      <span><i class="fa-solid fa-angle-down d-lg-inline d-none"></i></span>
+    </a>
+    <ul class="sub-menu">
+      <li><a href="on-grid">On Grid Solution</a></li>
+      <li><a href="off-grid">Off Grid Solution</a></li>
+      <li><a href="hybrid">Hybrid Solution</a></li>
+      <li><a href="residential-solar">Residential Solar Solution</a></li>
+      <li><a href="housing-societies">Housing Societies Solution</a></li>
+      <li><a href="c&i">Commercial & Industrial (C&I) Solution</a></li>
+    </ul>
+  </li>
+
+  <!-- Services Dropdown -->
+  <li class="has-dropdown">
+    <a href="#">
+      Services 
+      <span><i class="fa-solid fa-angle-down d-lg-inline d-none"></i></span>
+    </a>
+    <ul class="sub-menu">
+      <li><a href="epc-services#best-core-service">Our Coure Services</a></li>
+      <li><a href="epc-services#solar-epc">EPC Services</a></li>
+      <li><a href="ic-services#Installation-Commissioning">I&amp;C Services</a></li>
+      <li><a href="amc-services#solar-amc">AMC Services</a></li>
+      <li><a href="open-access-services#open-access">Open Access Services.</a></li>
+      <li><a href="cleaning-services#cleaning-section">Cleaning Services</a></li>
+    </ul>
+  </li>
+
+  <li><a href="contact" class="nav-link">Contact Us</a></li>
+</ul>
+              </nav>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6 text-end">
+
+  <!-- Social Icons (Desktop) -->
+  <div class="nav-social d-none d-lg-flex">
+    <a href="https://www.linkedin.com/company/arpy-solar" target="_blank">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="#" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="#" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="vl-header-action-item d-block d-lg-none">
+    <button type="button" class="vl-offcanvas-toggle">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </button>
+  </div>
+
+</div>
+        </div>
+      </div>
+    </div>
+    
+  </header>
+ <!-- Floating WhatsApp & Call Buttons -->
+<div class="floating-contact">
+  
+  <!-- WhatsApp -->
+  <a href="https://wa.me/919971122890" target="_blank" class="whatsapp-float">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Call -->
+  <a href="tel:+919971122890" class="call-float">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+</div>
